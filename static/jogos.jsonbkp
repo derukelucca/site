@@ -1,0 +1,498 @@
+[
+  {
+    "id": 2,
+    "grupo": "Grupo A",
+    "rodada": 1,
+    "time_casa_nome": "Palmeiras (BRA)",
+    "time_fora_nome": "Porto (POR)",
+    "data_jogo": "2025-06-15 19:00"
+  },
+  {
+    "id": 3,
+    "grupo": "Grupo B",
+    "rodada": 1,
+    "time_casa_nome": "PSG (FRA)",
+    "time_fora_nome": "Atlético de Madrid (ESP)",
+    "data_jogo": "2025-06-15 16:00"
+  },
+  {
+    "id": 4,
+    "grupo": "Grupo B",
+    "rodada": 1,
+    "time_casa_nome": "Botafogo (BRA)",
+    "time_fora_nome": "Seattle Sounders (EUA)",
+    "data_jogo": "2025-06-15 23:00"
+  },
+  {
+    "id": 5,
+    "grupo": "Grupo C",
+    "rodada": 1,
+    "time_casa_nome": "Bayern de Munique (ALE)",
+    "time_fora_nome": "Auckland City (NZL)",
+    "data_jogo": "2025-06-15 13:00"
+  },
+  {
+    "id": 6,
+    "grupo": "Grupo C",
+    "rodada": 1,
+    "time_casa_nome": "Boca Juniors (ARG)",
+    "time_fora_nome": "Benfica (POR)",
+    "data_jogo": "2025-06-16 19:00"
+  },
+  {
+    "id": 7,
+    "grupo": "Grupo D",
+    "rodada": 1,
+    "time_casa_nome": "Chelsea (ING)",
+    "time_fora_nome": "Los Angeles FC (EUA)",
+    "data_jogo": "2025-06-16 16:00"
+  },
+  {
+    "id": 8,
+    "grupo": "Grupo D",
+    "rodada": 1,
+    "time_casa_nome": "Flamengo (BRA)",
+    "time_fora_nome": "Espérance (TUN)",
+    "data_jogo": "2025-06-16 22:00"
+  },
+  {
+    "id": 9,
+    "grupo": "Grupo E",
+    "rodada": 1,
+    "time_casa_nome": "River Plate (ARG)",
+    "time_fora_nome": "Urawa Reds (JPN)",
+    "data_jogo": "2025-06-17 16:00"
+  },
+  {
+    "id": 10,
+    "grupo": "Grupo E",
+    "rodada": 1,
+    "time_casa_nome": "Monterrey (MEX)",
+    "time_fora_nome": "Inter de Milão (ITA)",
+    "data_jogo": "2025-06-17 22:00"
+  },
+  {
+    "id": 11,
+    "grupo": "Grupo F",
+    "rodada": 1,
+    "time_casa_nome": "Fluminense (BRA)",
+    "time_fora_nome": "Borussia Dortmund (ALE)",
+    "data_jogo": "2025-06-17 13:00"
+  },
+  {
+    "id": 12,
+    "grupo": "Grupo F",
+    "rodada": 1,
+    "time_casa_nome": "Ulsan HD (KOR)",
+    "time_fora_nome": "Mamelodi Sundowns (AFS)",
+    "data_jogo": "2025-06-17 19:00"
+  },
+  {
+    "id": 13,
+    "grupo": "Grupo G",
+    "rodada": 1,
+    "time_casa_nome": "Manchester City (ING)",
+    "time_fora_nome": "Wydad Casablanca (MAR)",
+    "data_jogo": "2025-06-18 13:00"
+  },
+  {
+    "id": 14,
+    "grupo": "Grupo G",
+    "rodada": 1,
+    "time_casa_nome": "Al Ain (EAU)",
+    "time_fora_nome": "Juventus (ITA)",
+    "data_jogo": "2025-06-18 22:00"
+  },
+  {
+    "id": 15,
+    "grupo": "Grupo H",
+    "rodada": 1,
+    "time_casa_nome": "Real Madrid (ESP)",
+    "time_fora_nome": "Al-Hilal (SAU)",
+    "data_jogo": "2025-06-18 16:00"
+  },
+  {
+    "id": 16,
+    "grupo": "Grupo H",
+    "rodada": 1,
+    "time_casa_nome": "Pachuca (MEX)",
+    "time_fora_nome": "RB Salzburg (AUT)",
+    "data_jogo": "2025-06-18 19:00"
+  },
+  {
+    "id": 17,
+    "grupo": "Grupo A",
+    "rodada": 2,
+    "time_casa_nome": "Palmeiras (BRA)",
+    "time_fora_nome": "Al Ahly (EGI)",
+    "data_jogo": "2025-06-19 13:00"
+  },
+  {
+    "id": 18,
+    "grupo": "Grupo A",
+    "rodada": 2,
+    "time_casa_nome": "Inter Miami (EUA)",
+    "time_fora_nome": "Porto (POR)",
+    "data_jogo": "2025-06-19 16:00"
+  },
+  {
+    "id": 19,
+    "grupo": "Grupo B",
+    "rodada": 2,
+    "time_casa_nome": "Seattle Sounders (EUA)",
+    "time_fora_nome": "Atlético de Madrid (ESP)",
+    "data_jogo": "2025-06-19 19:00"
+  },
+  {
+    "id": 20,
+    "grupo": "Grupo B",
+    "rodada": 2,
+    "time_casa_nome": "PSG (FRA)",
+    "time_fora_nome": "Botafogo (BRA)",
+    "data_jogo": "2025-06-19 22:00"
+  },
+  {
+    "id": 21,
+    "grupo": "Grupo C",
+    "rodada": 2,
+    "time_casa_nome": "Benfica (POR)",
+    "time_fora_nome": "Auckland City (NZL)",
+    "data_jogo": "2025-06-20 13:00"
+  },
+  {
+    "id": 22,
+    "grupo": "Grupo D",
+    "rodada": 2,
+    "time_casa_nome": "Flamengo (BRA)",
+    "time_fora_nome": "Chelsea (ING)",
+    "data_jogo": "2025-06-20 15:00"
+  },
+  {
+    "id": 23,
+    "grupo": "Grupo D",
+    "rodada": 2,
+    "time_casa_nome": "Los Angeles FC (EUA)",
+    "time_fora_nome": "Espérance (TUN)",
+    "data_jogo": "2025-06-20 19:00"
+  },
+  {
+    "id": 24,
+    "grupo": "Grupo C",
+    "rodada": 2,
+    "time_casa_nome": "Bayern de Munique (ALE)",
+    "time_fora_nome": "Boca Juniors (ARG)",
+    "data_jogo": "2025-06-20 22:00"
+  },
+  {
+    "id": 25,
+    "grupo": "Grupo F",
+    "rodada": 2,
+    "time_casa_nome": "Borussia Dortmund (ALE)",
+    "time_fora_nome": "Mamelodi Sundowns (AFS)",
+    "data_jogo": "2025-06-21 13:00"
+  },
+  {
+    "id": 26,
+    "grupo": "Grupo E",
+    "rodada": 2,
+    "time_casa_nome": "Inter de Milão (ITA)",
+    "time_fora_nome": "Urawa Reds (JPN)",
+    "data_jogo": "2025-06-21 16:00"
+  },
+  {
+    "id": 27,
+    "grupo": "Grupo F",
+    "rodada": 2,
+    "time_casa_nome": "Fluminense (BRA)",
+    "time_fora_nome": "Ulsan HD (KOR)",
+    "data_jogo": "2025-06-21 19:00"
+  },
+  {
+    "id": 28,
+    "grupo": "Grupo E",
+    "rodada": 2,
+    "time_casa_nome": "River Plate (ARG)",
+    "time_fora_nome": "Monterrey (MEX)",
+    "data_jogo": "2025-06-21 22:00"
+  },
+  {
+    "id": 29,
+    "grupo": "Grupo G",
+    "rodada": 2,
+    "time_casa_nome": "Juventus (ITA)",
+    "time_fora_nome": "Wydad Casablanca (MAR)",
+    "data_jogo": "2025-06-22 13:00"
+  },
+  {
+    "id": 30,
+    "grupo": "Grupo H",
+    "rodada": 2,
+    "time_casa_nome": "Real Madrid (ESP)",
+    "time_fora_nome": "Pachuca (MEX)",
+    "data_jogo": "2025-06-22 16:00"
+  },
+  {
+    "id": 31,
+    "grupo": "Grupo G",
+    "rodada": 2,
+    "time_casa_nome": "RB Salzburg (AUT)",
+    "time_fora_nome": "Al-Hilal (SAU)",
+    "data_jogo": "2025-06-22 19:00"
+  },
+  {
+    "id": 32,
+    "grupo": "Grupo G",
+    "rodada": 2,
+    "time_casa_nome": "Manchester City (ING)",
+    "time_fora_nome": "Al Ain (EAU)",
+    "data_jogo": "2025-06-22 22:00"
+  },
+  {
+    "id": 33,
+    "grupo": "Grupo B",
+    "rodada": 3,
+    "time_casa_nome": "Atlético de Madrid (ESP)",
+    "time_fora_nome": "Botafogo (BRA)",
+    "data_jogo": "2025-06-23 16:00"
+  },
+  {
+    "id": 34,
+    "grupo": "Grupo B",
+    "rodada": 3,
+    "time_casa_nome": "Seattle Sounders (EUA)",
+    "time_fora_nome": "PSG (FRA)",
+    "data_jogo": "2025-06-23 16:00"
+  },
+  {
+    "id": 35,
+    "grupo": "Grupo A",
+    "rodada": 3,
+    "time_casa_nome": "Inter Miami (EUA)",
+    "time_fora_nome": "Palmeiras (BRA)",
+    "data_jogo": "2025-06-23 22:00"
+  },
+  {
+    "id": 36,
+    "grupo": "Grupo A",
+    "rodada": 3,
+    "time_casa_nome": "Porto (POR)",
+    "time_fora_nome": "Al Ahly (EGI)",
+    "data_jogo": "2025-06-23 22:00"
+  },
+  {
+    "id": 37,
+    "grupo": "Grupo C",
+    "rodada": 3,
+    "time_casa_nome": "Auckland City (NZL)",
+    "time_fora_nome": "Boca Juniors (ARG)",
+    "data_jogo": "2025-06-24 16:00"
+  },
+  {
+    "id": 38,
+    "grupo": "Grupo C",
+    "rodada": 3,
+    "time_casa_nome": "Benfica (POR)",
+    "time_fora_nome": "Bayern de Munique (ALE)",
+    "data_jogo": "2025-06-24 16:00"
+  },
+  {
+    "id": 39,
+    "grupo": "Grupo D",
+    "rodada": 3,
+    "time_casa_nome": "Espérance (TUN)",
+    "time_fora_nome": "Chelsea (ING)",
+    "data_jogo": "2025-06-24 22:00"
+  },
+  {
+    "id": 40,
+    "grupo": "Grupo D",
+    "rodada": 3,
+    "time_casa_nome": "Los Angeles FC (EUA)",
+    "time_fora_nome": "Flamengo (BRA)",
+    "data_jogo": "2025-06-24 22:00"
+  },
+  {
+    "id": 41,
+    "grupo": "Grupo F",
+    "rodada": 3,
+    "time_casa_nome": "Borussia Dortmund (ALE)",
+    "time_fora_nome": "Ulsan HD (KOR)",
+    "data_jogo": "2025-06-25 16:00"
+  },
+  {
+    "id": 42,
+    "grupo": "Grupo F",
+    "rodada": 3,
+    "time_casa_nome": "Mamelodi Sundowns (AFS)",
+    "time_fora_nome": "Fluminense (BRA)",
+    "data_jogo": "2025-06-25 16:00"
+  },
+  {
+    "id": 43,
+    "grupo": "Grupo E",
+    "rodada": 3,
+    "time_casa_nome": "Inter de Milão (ITA)",
+    "time_fora_nome": "River Plate (ARG)",
+    "data_jogo": "2025-06-25 22:00"
+  },
+  {
+    "id": 44,
+    "grupo": "Grupo E",
+    "rodada": 3,
+    "time_casa_nome": "Urawa Reds (JPN)",
+    "time_fora_nome": "Monterrey (MEX)",
+    "data_jogo": "2025-06-25 22:00"
+  },
+  {
+    "id": 45,
+    "grupo": "Grupo G",
+    "rodada": 3,
+    "time_casa_nome": "Juventus (ITA)",
+    "time_fora_nome": "Manchester City (ING)",
+    "data_jogo": "2025-06-26 16:00"
+  },
+  {
+    "id": 46,
+    "grupo": "Grupo G",
+    "rodada": 3,
+    "time_casa_nome": "Wydad Casablanca (MAR)",
+    "time_fora_nome": "Al Ain (EAU)",
+    "data_jogo": "2025-06-26 16:00"
+  },
+  {
+    "id": 47,
+    "grupo": "Grupo H",
+    "rodada": 3,
+    "time_casa_nome": "RB Salzburg (AUT)",
+    "time_fora_nome": "Real Madrid (ESP)",
+    "data_jogo": "2025-06-26 22:00"
+  },
+  {
+    "id": 48,
+    "grupo": "Grupo H",
+    "rodada": 3,
+    "time_casa_nome": "Al-Hilal (SAU)",
+    "time_fora_nome": "Pachuca (MEX)",
+    "data_jogo": "2025-06-26 22:00"
+  },
+  {
+    "id": 49,
+    "grupo": "Grupo A",
+    "rodada": 4,
+    "time_casa_nome": "Palmeiras (BRA)",
+    "time_fora_nome": "Botafogo (BRA)",
+    "data_jogo": "2025-06-28 13:00"
+  },
+  {
+    "id": 50,
+    "grupo": "Grupo D",
+    "rodada": 4,
+    "time_casa_nome": "Benfica (POR)",
+    "time_fora_nome": "Chelsea (ING)",
+    "data_jogo": "2025-06-28 17:00"
+  },
+  {
+    "id": 51,
+    "grupo": "Grupo B",
+    "rodada": 4,
+    "time_casa_nome": "PSG (FRA)",
+    "time_fora_nome": "Inter Miami (EUA)",
+    "data_jogo": "2025-06-29 13:00"
+  },
+  {
+    "id": 52,
+    "grupo": "Grupo C",
+    "rodada": 4,
+    "time_casa_nome": "Flamengo (BRA)",
+    "time_fora_nome": "Bayern de Munique (ALE)",
+    "data_jogo": "2025-06-29 17:00"
+  },
+  {
+    "id": 53,
+    "grupo": "Grupo F",
+    "rodada": 4,
+    "time_casa_nome": "Inter de Milão (ITA)",
+    "time_fora_nome": "Fluminense (BRA)",
+    "data_jogo": "2025-06-30 16:00"
+  },
+  {
+    "id": 54,
+    "grupo": "Grupo G",
+    "rodada": 4,
+    "time_casa_nome": "Manchester City (ING)",
+    "time_fora_nome": "Al-Hilal (SAU)",
+    "data_jogo": "2025-06-30 22:00"
+  },
+  {
+    "id": 55,
+    "grupo": "Grupo H",
+    "rodada": 4,
+    "time_casa_nome": "Real Madrid (ESP)",
+    "time_fora_nome": "Juventus (ITA)",
+    "data_jogo": "2025-07-01 16:00"
+  },
+  {
+    "id": 56,
+    "grupo": "Grupo E",
+    "rodada": 4,
+    "time_casa_nome": "Borussia Dortmund (ALE)",
+    "time_fora_nome": "Monterrey (MEX)",
+    "data_jogo": "2025-07-01 22:00"
+  },
+  {
+    "id": 57,
+    "grupo": "Grupo G",
+    "rodada": 5,
+    "time_casa_nome": "Fluminense (BRA)",
+    "time_fora_nome": "Al-Hilal (SAU)",
+    "data_jogo": "2025-07-04 16:00"
+  },
+  {
+    "id": 58,
+    "grupo": "Grupo D",
+    "rodada": 5,
+    "time_casa_nome": "Palmeiras (BRA)",
+    "time_fora_nome": "Chelsea (ING)",
+    "data_jogo": "2025-07-04 22:00"
+  },
+  {
+    "id": 59,
+    "grupo": "Grupo C",
+    "rodada": 5,
+    "time_casa_nome": "PSG (FRA)",
+    "time_fora_nome": "Bayern de Munique (ALE)",
+    "data_jogo": "2025-07-05 13:00"
+  },
+  {
+    "id": 60,
+    "grupo": "Grupo H",
+    "rodada": 5,
+    "time_casa_nome": "Borussia Dortmund (ALE)",
+    "time_fora_nome": "Real Madrid (ESP)",
+    "data_jogo": "2025-07-05 17:00"
+  },
+  {
+    "id": 61,
+    "grupo": "Grupo H",
+    "rodada": 6,
+    "time_casa_nome": "Fluminense (BRA)",
+    "time_fora_nome": "Chelsea (ING)",
+    "data_jogo": "2025-07-08 16:00"
+  },
+  {
+    "id": 62,
+    "grupo": "Grupo H",
+    "rodada": 6,
+    "time_casa_nome": "PSG (FRA)",
+    "time_fora_nome": "Real Madrid (ESP)",
+    "data_jogo": "2025-07-09 16:00"
+  },
+  {
+    "id": 63,
+    "grupo": "Grupo H",
+    "rodada": 6,
+    "time_casa_nome": "Chelsea (ING)",
+    "time_fora_nome": "PSG (FRA)",
+    "data_jogo": "2025-07-13 16:00"
+  }
+]

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel Admin</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+    input[type="number"] { width: 50px; }
+    select, button, a { padding: 6px; margin-right: 10px; }
+    form { margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Painel Admin</h1>
+  <a href="/admin/jogo/novo">Novo Jogo</a>
+
+  <!-- Seletor de rodada -->
+  <form method="POST">
+    <label for="rodada_atual">Rodada ativa:</label>
+    <select name="rodada_atual" id="rodada_atual" onchange="this.form.submit()">
+      {% set rodadas = jogos | map(attribute='rodada') | unique | sort %}
+      {% for r in rodadas %}
+        <option value="{{ r }}" {% if r == rodada_atual %}selected{% endif %}>
+          Rodada {{ r }}
+        </option>
+      {% endfor %}
+    </select>
+  </form>
+  
+
+  <!-- Formulário para resultados -->
+  <form method="POST">
+    <table>
+      <thead>
+        <tr>
+          <th>Rodada</th>
+          <th>Data/Hora</th>
+          <th>Casa</th>
+          <th>Placar Casa</th>
+          <th>Fora</th>
+          <th>Placar Fora</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for jogo in jogos %}
+        <tr>
+          <td>{{ jogo.rodada }}</td>
+          <td>{{ jogo.data_jogo }}</td>
+          <td>{{ jogo.time_casa_nome }}</td>
+          <td>
+            <input type="number" name="casa_{{ jogo.id }}" min="0"
+              value="{% for r in resultados if r.jogo_id == jogo.id %}{{ r.placar_casa }}{% endfor %}">
+          </td>
+          <td>{{ jogo.time_fora_nome }}</td>
+          <td>
+            <input type="number" name="fora_{{ jogo.id }}" min="0"
+              value="{% for r in resultados if r.jogo_id == jogo.id %}{{ r.placar_fora }}{% endfor %}">
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <br>
+    <button type="submit">Salvar Resultados</button>
+  </form>
+</body>
+</html>
+

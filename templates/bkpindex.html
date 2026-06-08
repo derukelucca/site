@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Apostas</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+  <style>
+    input[type="number"] {
+      color: #333;
+      background-color: #fff;
+    }
+    .linha-verde   { background-color: #d4edda !important; }
+    .linha-amarelo { background-color: #fff3cd !important; }
+    .linha-vermelho{ background-color: #f8d7da !important; }
+    table td input { margin: 0 auto; display: block; }
+    #botoes-rodada button {
+      margin: 0 5px 10px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Apostas</h1>
+
+    <form id="top-controls">
+      <label for="usuario">Usuário:</label>
+      <select id="usuario" required>
+        <option value="" selected>Selecione um usuário</option>
+      </select>
+
+      <div style="margin-top: 1rem;">
+        <button type="button" onclick="enviarTodasApostas()">Enviar Apostas</button>
+        <button type="button" onclick="window.location.href='/ranking'">Ver Ranking</button>
+      </div>
+    </form>
+
+    <div id="botoes-rodada" style="margin: 1rem 0;"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Rodada</th>
+          <th>Data/Hora</th>
+          <th>Casa</th>
+          <th>Placar</th>
+          <th>X</th>
+          <th>Placar</th>
+          <th>Fora</th>
+          <th>Pontos</th>
+        </tr>
+      </thead>
+      <tbody id="tabela-jogos"></tbody>
+    </table>
+  </main>
+
+  <script>
+    function parseDataBrasilia(dataStr) {
+      return new Date(dataStr + ' -03:00');
+    }
+
+    let usuarios = [];
+    let jogos = [];
+    let apostas = [];
+    let resultados = [];
+    let rodadaAtual = 1;
+
+    async function carregarDadosIniciais() {
+      [usuarios, jogos, rodadaData, resultadosData] = await Promise.all([
+        fetch('/static/usuarios.json').then(r => r.json()),
+        fetch('/static/jogos.json').then(r => r.json()),
+        fetch('/static/rodada_atual.json').then(r => r.json()).catch(() => ({ rodada: 1 })),
+        fetch('/static/resultados.json').then(r => r.json()).catch(() => [])
+      ]);
+
+      rodadaAtual = rodadaData.rodada || 1;
+      resultados = resultadosData;
+
+      const usuarioSelect = document.getElementById('usuario');
+      usuarioSelect.innerHTML = '<option value="" selected>Selecione um usuário</option>';
+
+      usuarios.forEach(u => {
+        const opt = document.createElement('option');
+        opt.value = u.nome;
+        opt.textContent = u.nome;
+        usuarioSelect.appendChild(opt);
+      });
+
+      usuarioSelect.addEventListener('change', async () => {
+        if (!usuarioSelect.value) {
+          document.getElementById('tabela-jogos').innerHTML = '';
+          return;
+        }
+        await carregarApostas();
+        montarTabela();
+      });
+
+      criarBotoesRodada();
+
+      if (usuarioSelect.value) {
+        await carregarApostas();
+        montarTabela();
+      }
+    }
+
+    function criarBotoesRodada() {
+      const rodadasUnicas = [...new Set(jogos.map(j => j.rodada))].sort((a, b) => a - b);
+      const botoesContainer = document.getElementById('botoes-rodada');
+      botoesContainer.innerHTML = '';
+
+      rodadasUnicas.forEach(r => {
+        const btn = document.createElement('button');
+        btn.textContent = `Rodada ${r}`;
+        btn.className = (r === rodadaAtual) ? 'contrast' : 'outline';
+
+        btn.onclick = async () => {
+          rodadaAtual = r;
+          atualizarEstiloBotoes(rodadasUnicas);
+          const usuarioAtual = document.getElementById('usuario').value;
+          if (usuarioAtual) {
+            await carregarApostas();
+            montarTabela();
+          } else {
+            document.getElementById('tabela-jogos').innerHTML = '';
+          }
+        };
+
+        botoesContainer.appendChild(btn);
+      });
+    }
+
+    function atualizarEstiloBotoes(rodadas) {
+      const botoesContainer = document.getElementById('botoes-rodada');
+      rodadas.forEach(r => {
+        const btn = [...botoesContainer.children].find(b => b.textContent === `Rodada ${r}`);
+        if (btn) btn.className = (r === rodadaAtual) ? 'contrast' : 'outline';
+      });
+    }
+
+    async function carregarApostas() {
+      apostas = await fetch('/static/apostas.json').then(r => r.json());
+    }
+
+    function compararResultado(aposta, resultado) {
+      if (!aposta || !resultado) return 'vermelho';
+
+      const acertoExato = (aposta.placar_time_casa === resultado.placar_casa &&
+                           aposta.placar_time_fora === resultado.placar_fora);
+
+      const vencedorResultado = resultado.placar_casa > resultado.placar_fora ? 'casa' :
+                                resultado.placar_casa < resultado.placar_fora ? 'fora' : 'empate';
+
+      const vencedorAposta = aposta.placar_time_casa > aposta.placar_time_fora ? 'casa' :
+                             aposta.placar_time_casa < aposta.placar_time_fora ? 'fora' : 'empate';
+
+      if (acertoExato) return 'verde';
+      if (vencedorResultado === vencedorAposta) return 'amarelo';
+      return 'vermelho';
+    }
+
+    function calcularPontos(aposta, resultado) {
+      if (!aposta || !resultado) return 0;
+
+      const acertoExato = (aposta.placar_time_casa === resultado.placar_casa &&
+                           aposta.placar_time_fora === resultado.placar_fora);
+
+      const vencedorResultado = resultado.placar_casa > resultado.placar_fora ? 'casa' :
+                                resultado.placar_casa < resultado.placar_fora ? 'fora' : 'empate';
+
+      const vencedorAposta = aposta.placar_time_casa > aposta.placar_time_fora ? 'casa' :
+                             aposta.placar_time_casa < aposta.placar_time_fora ? 'fora' : 'empate';
+
+      if (acertoExato) return 5;
+      if (vencedorResultado === vencedorAposta) return 3;
+      return 0;
+    }
+
+    function montarTabela() {
+      const usuarioAtual = document.getElementById('usuario').value;
+      if (!usuarioAtual) {
+        document.getElementById('tabela-jogos').innerHTML = '';
+        return;
+      }
+
+      const apostasUsuarioJogo = {};
+      apostas.forEach(a => {
+        if (a.usuario === usuarioAtual) {
+          apostasUsuarioJogo[`${a.usuario}_${a.jogo_id}`] = a;
+        }
+      });
+
+      const jogosRodada = jogos.filter(j => j.rodada === rodadaAtual);
+      jogosRodada.sort((a, b) => parseDataBrasilia(a.data_jogo) - parseDataBrasilia(b.data_jogo));
+
+      const agora = new Date();
+      const corpo = document.getElementById('tabela-jogos');
+      corpo.innerHTML = '';
+
+      jogosRodada.forEach(jogo => {
+        const dataJogo = parseDataBrasilia(jogo.data_jogo);
+        const podeApostar = agora < dataJogo;
+
+        const apostaKey = `${usuarioAtual}_${jogo.id}`;
+        const aposta = apostasUsuarioJogo[apostaKey] || null;
+        const resultado = resultados.find(r => r.jogo_id === jogo.id) || null;
+
+        let classeLinha = '';
+        if (!podeApostar) {
+          const cor = compararResultado(aposta, resultado);
+          if (cor === 'verde') classeLinha = 'linha-verde';
+          else if (cor === 'amarelo') classeLinha = 'linha-amarelo';
+          else if (cor === 'vermelho') classeLinha = 'linha-vermelho';
+        }
+
+        const pontos = calcularPontos(aposta, resultado);
+
+        let corPontos = 'white';
+        if (resultado) {
+          if (pontos === 5) corPontos = 'green';
+          else if (pontos === 3) corPontos = 'yellow';
+          else corPontos = 'red';
+        }
+
+        const quadradoPontos = `<div style="width:20px; height:20px; background-color:${corPontos}; border-radius:4px; margin: auto;"></div>`;
+
+        const linha = document.createElement('tr');
+        if (classeLinha) linha.classList.add(classeLinha);
+
+        linha.innerHTML = `
+          <td>${jogo.rodada}</td>
+          <td>${jogo.data_jogo}</td>
+          <td>${jogo.time_casa_nome}</td>
+          <td><input type="number" min="0" id="casa_${jogo.id}" value="${aposta ? aposta.placar_time_casa : ''}" ${!podeApostar ? 'disabled' : ''}></td>
+          <td><strong>X</strong></td>
+          <td><input type="number" min="0" id="fora_${jogo.id}" value="${aposta ? aposta.placar_time_fora : ''}" ${!podeApostar ? 'disabled' : ''}></td>
+          <td>${jogo.time_fora_nome}</td>
+          <td style="text-align:center;">${quadradoPontos}</td>
+        `;
+        corpo.appendChild(linha);
+      });
+    }
+
+    async function enviarTodasApostas() {
+      const usuario = document.getElementById('usuario').value;
+      if (!usuario) {
+        alert('Selecione um usuário antes de enviar as apostas.');
+        return;
+      }
+      const jogosRodada = jogos.filter(j => j.rodada === rodadaAtual);
+      const agora = new Date();
+      let totalEnviadas = 0;
+      let totalIgnoradas = 0;
+
+      for (const jogo of jogosRodada) {
+        const dataJogo = parseDataBrasilia(jogo.data_jogo);
+        if (agora >= dataJogo) {
+          totalIgnoradas++;
+          continue;
+        }
+
+        const id = jogo.id;
+        const casaInput = document.getElementById(`casa_${id}`);
+        const foraInput = document.getElementById(`fora_${id}`);
+        const placarCasa = parseInt(casaInput.value);
+        const placarFora = parseInt(foraInput.value);
+
+        if (isNaN(placarCasa) || isNaN(placarFora)) continue;
+
+        const res = await fetch('/apostar', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            usuario,
+            jogo_id: id,
+            placar_time_casa: placarCasa,
+            placar_time_fora: placarFora
+          })
+        });
+
+        const json = await res.json();
+        if (json.status === 'sucesso') totalEnviadas++;
+      }
+
+      await carregarApostas();
+      montarTabela();
+
+      alert(`Apostas enviadas com sucesso (${totalEnviadas}). Ignoradas: ${totalIgnoradas}.`);
+    }
+
+    window.onload = carregarDadosIniciais;
+  </script>
+</body>
+</html>
+

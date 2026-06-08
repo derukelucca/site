@@ -1,0 +1,578 @@
+[
+  {
+    "id": 1,
+    "grupo": "Grupo A",
+    "rodada": 1,
+    "time_casa_nome": "México",
+    "time_fora_nome": "África do Sul",
+    "data_jogo": "2026-06-11 16:00"
+  },
+  {
+    "id": 2,
+    "grupo": "Grupo A",
+    "rodada": 1,
+    "time_casa_nome": "Coreia do Sul",
+    "time_fora_nome": "República Tcheca",
+    "data_jogo": "2026-06-11 23:00"
+  },
+  {
+    "id": 3,
+    "grupo": "Grupo A",
+    "rodada": 2,
+    "time_casa_nome": "República Tcheca",
+    "time_fora_nome": "África do Sul",
+    "data_jogo": "2026-06-18 13:00"
+  },
+  {
+    "id": 4,
+    "grupo": "Grupo A",
+    "rodada": 2,
+    "time_casa_nome": "México",
+    "time_fora_nome": "Coreia do Sul",
+    "data_jogo": "2026-06-18 22:00"
+  },
+  {
+    "id": 5,
+    "grupo": "Grupo A",
+    "rodada": 3,
+    "time_casa_nome": "República Tcheca",
+    "time_fora_nome": "México",
+    "data_jogo": "2026-06-24 22:00"
+  },
+  {
+    "id": 6,
+    "grupo": "Grupo A",
+    "rodada": 3,
+    "time_casa_nome": "África do Sul",
+    "time_fora_nome": "Coreia do Sul",
+    "data_jogo": "2026-06-24 22:00"
+  },
+  {
+    "id": 7,
+    "grupo": "Grupo B",
+    "rodada": 1,
+    "time_casa_nome": "Canadá",
+    "time_fora_nome": "Bósnia e Herzegovina",
+    "data_jogo": "2026-06-12 16:00"
+  },
+  {
+    "id": 8,
+    "grupo": "Grupo B",
+    "rodada": 1,
+    "time_casa_nome": "Catar",
+    "time_fora_nome": "Suíça",
+    "data_jogo": "2026-06-13 16:00"
+  },
+  {
+    "id": 9,
+    "grupo": "Grupo B",
+    "rodada": 2,
+    "time_casa_nome": "Suíça",
+    "time_fora_nome": "Bósnia e Herzegovina",
+    "data_jogo": "2026-06-18 16:00"
+  },
+  {
+    "id": 10,
+    "grupo": "Grupo B",
+    "rodada": 2,
+    "time_casa_nome": "Canadá",
+    "time_fora_nome": "Catar",
+    "data_jogo": "2026-06-18 19:00"
+  },
+  {
+    "id": 11,
+    "grupo": "Grupo B",
+    "rodada": 3,
+    "time_casa_nome": "Suíça",
+    "time_fora_nome": "Canadá",
+    "data_jogo": "2026-06-24 16:00"
+  },
+  {
+    "id": 12,
+    "grupo": "Grupo B",
+    "rodada": 3,
+    "time_casa_nome": "Bósnia e Herzegovina",
+    "time_fora_nome": "Catar",
+    "data_jogo": "2026-06-24 16:00"
+  },
+  {
+    "id": 13,
+    "grupo": "Grupo C",
+    "rodada": 1,
+    "time_casa_nome": "Brasil",
+    "time_fora_nome": "Marrocos",
+    "data_jogo": "2026-06-13 19:00"
+  },
+  {
+    "id": 14,
+    "grupo": "Grupo C",
+    "rodada": 1,
+    "time_casa_nome": "Haiti",
+    "time_fora_nome": "Escócia",
+    "data_jogo": "2026-06-13 22:00"
+  },
+  {
+    "id": 15,
+    "grupo": "Grupo C",
+    "rodada": 2,
+    "time_casa_nome": "Escócia",
+    "time_fora_nome": "Marrocos",
+    "data_jogo": "2026-06-19 19:00"
+  },
+  {
+    "id": 16,
+    "grupo": "Grupo C",
+    "rodada": 2,
+    "time_casa_nome": "Brasil",
+    "time_fora_nome": "Haiti",
+    "data_jogo": "2026-06-19 21:30"
+  },
+  {
+    "id": 17,
+    "grupo": "Grupo C",
+    "rodada": 3,
+    "time_casa_nome": "Escócia",
+    "time_fora_nome": "Brasil",
+    "data_jogo": "2026-06-24 19:00"
+  },
+  {
+    "id": 18,
+    "grupo": "Grupo C",
+    "rodada": 3,
+    "time_casa_nome": "Marrocos",
+    "time_fora_nome": "Haiti",
+    "data_jogo": "2026-06-24 19:00"
+  },
+  {
+    "id": 19,
+    "grupo": "Grupo D",
+    "rodada": 1,
+    "time_casa_nome": "Estados Unidos",
+    "time_fora_nome": "Paraguai",
+    "data_jogo": "2026-06-12 22:00"
+  },
+  {
+    "id": 20,
+    "grupo": "Grupo D",
+    "rodada": 1,
+    "time_casa_nome": "Austrália",
+    "time_fora_nome": "Turquia",
+    "data_jogo": "2026-06-14 01:00"
+  },
+  {
+    "id": 21,
+    "grupo": "Grupo D",
+    "rodada": 2,
+    "time_casa_nome": "Estados Unidos",
+    "time_fora_nome": "Austrália",
+    "data_jogo": "2026-06-19 16:00"
+  },
+  {
+    "id": 22,
+    "grupo": "Grupo D",
+    "rodada": 2,
+    "time_casa_nome": "Turquia",
+    "time_fora_nome": "Paraguai",
+    "data_jogo": "2026-06-20 00:00"
+  },
+  {
+    "id": 23,
+    "grupo": "Grupo D",
+    "rodada": 3,
+    "time_casa_nome": "Turquia",
+    "time_fora_nome": "Estados Unidos",
+    "data_jogo": "2026-06-25 23:00"
+  },
+  {
+    "id": 24,
+    "grupo": "Grupo D",
+    "rodada": 3,
+    "time_casa_nome": "Paraguai",
+    "time_fora_nome": "Austrália",
+    "data_jogo": "2026-06-25 23:00"
+  },
+  {
+    "id": 25,
+    "grupo": "Grupo E",
+    "rodada": 1,
+    "time_casa_nome": "Alemanha",
+    "time_fora_nome": "Curaçao",
+    "data_jogo": "2026-06-14 14:00"
+  },
+  {
+    "id": 26,
+    "grupo": "Grupo E",
+    "rodada": 1,
+    "time_casa_nome": "Costa do Marfim",
+    "time_fora_nome": "Equador",
+    "data_jogo": "2026-06-14 20:00"
+  },
+  {
+    "id": 27,
+    "grupo": "Grupo E",
+    "rodada": 2,
+    "time_casa_nome": "Alemanha",
+    "time_fora_nome": "Costa do Marfim",
+    "data_jogo": "2026-06-20 17:00"
+  },
+  {
+    "id": 28,
+    "grupo": "Grupo E",
+    "rodada": 2,
+    "time_casa_nome": "Equador",
+    "time_fora_nome": "Curaçao",
+    "data_jogo": "2026-06-20 21:00"
+  },
+  {
+    "id": 29,
+    "grupo": "Grupo E",
+    "rodada": 3,
+    "time_casa_nome": "Curaçao",
+    "time_fora_nome": "Costa do Marfim",
+    "data_jogo": "2026-06-25 17:00"
+  },
+  {
+    "id": 30,
+    "grupo": "Grupo E",
+    "rodada": 3,
+    "time_casa_nome": "Equador",
+    "time_fora_nome": "Alemanha",
+    "data_jogo": "2026-06-25 17:00"
+  },
+  {
+    "id": 31,
+    "grupo": "Grupo F",
+    "rodada": 1,
+    "time_casa_nome": "Holanda",
+    "time_fora_nome": "Japão",
+    "data_jogo": "2026-06-14 17:00"
+  },
+  {
+    "id": 32,
+    "grupo": "Grupo F",
+    "rodada": 1,
+    "time_casa_nome": "Suécia",
+    "time_fora_nome": "Tunísia",
+    "data_jogo": "2026-06-14 23:00"
+  },
+  {
+    "id": 33,
+    "grupo": "Grupo F",
+    "rodada": 2,
+    "time_casa_nome": "Holanda",
+    "time_fora_nome": "Suécia",
+    "data_jogo": "2026-06-20 14:00"
+  },
+  {
+    "id": 34,
+    "grupo": "Grupo F",
+    "rodada": 2,
+    "time_casa_nome": "Tunísia",
+    "time_fora_nome": "Japão",
+    "data_jogo": "2026-06-21 01:00"
+  },
+  {
+    "id": 35,
+    "grupo": "Grupo F",
+    "rodada": 3,
+    "time_casa_nome": "Japão",
+    "time_fora_nome": "Suécia",
+    "data_jogo": "2026-06-25 20:00"
+  },
+  {
+    "id": 36,
+    "grupo": "Grupo F",
+    "rodada": 3,
+    "time_casa_nome": "Tunísia",
+    "time_fora_nome": "Holanda",
+    "data_jogo": "2026-06-25 20:00"
+  },
+  {
+    "id": 37,
+    "grupo": "Grupo G",
+    "rodada": 1,
+    "time_casa_nome": "Bélgica",
+    "time_fora_nome": "Egito",
+    "data_jogo": "2026-06-15 16:00"
+  },
+  {
+    "id": 38,
+    "grupo": "Grupo G",
+    "rodada": 1,
+    "time_casa_nome": "Irã",
+    "time_fora_nome": "Nova Zelândia",
+    "data_jogo": "2026-06-15 22:00"
+  },
+  {
+    "id": 39,
+    "grupo": "Grupo G",
+    "rodada": 2,
+    "time_casa_nome": "Bélgica",
+    "time_fora_nome": "Irã",
+    "data_jogo": "2026-06-21 16:00"
+  },
+  {
+    "id": 40,
+    "grupo": "Grupo G",
+    "rodada": 2,
+    "time_casa_nome": "Nova Zelândia",
+    "time_fora_nome": "Egito",
+    "data_jogo": "2026-06-21 22:00"
+  },
+  {
+    "id": 41,
+    "grupo": "Grupo G",
+    "rodada": 3,
+    "time_casa_nome": "Egito",
+    "time_fora_nome": "Irã",
+    "data_jogo": "2026-06-27 00:00"
+  },
+  {
+    "id": 42,
+    "grupo": "Grupo G",
+    "rodada": 3,
+    "time_casa_nome": "Nova Zelândia",
+    "time_fora_nome": "Bélgica",
+    "data_jogo": "2026-06-27 00:00"
+  },
+  {
+    "id": 43,
+    "grupo": "Grupo H",
+    "rodada": 1,
+    "time_casa_nome": "Espanha",
+    "time_fora_nome": "Cabo Verde",
+    "data_jogo": "2026-06-15 13:00"
+  },
+  {
+    "id": 44,
+    "grupo": "Grupo H",
+    "rodada": 1,
+    "time_casa_nome": "Arábia Saudita",
+    "time_fora_nome": "Uruguai",
+    "data_jogo": "2026-06-15 19:00"
+  },
+  {
+    "id": 45,
+    "grupo": "Grupo H",
+    "rodada": 2,
+    "time_casa_nome": "Espanha",
+    "time_fora_nome": "Arábia Saudita",
+    "data_jogo": "2026-06-21 13:00"
+  },
+  {
+    "id": 46,
+    "grupo": "Grupo H",
+    "rodada": 2,
+    "time_casa_nome": "Uruguai",
+    "time_fora_nome": "Cabo Verde",
+    "data_jogo": "2026-06-21 19:00"
+  },
+  {
+    "id": 47,
+    "grupo": "Grupo H",
+    "rodada": 3,
+    "time_casa_nome": "Cabo Verde",
+    "time_fora_nome": "Arábia Saudita",
+    "data_jogo": "2026-06-26 21:00"
+  },
+  {
+    "id": 48,
+    "grupo": "Grupo H",
+    "rodada": 3,
+    "time_casa_nome": "Uruguai",
+    "time_fora_nome": "Espanha",
+    "data_jogo": "2026-06-26 21:00"
+  },
+  {
+    "id": 49,
+    "grupo": "Grupo I",
+    "rodada": 1,
+    "time_casa_nome": "França",
+    "time_fora_nome": "Senegal",
+    "data_jogo": "2026-06-16 16:00"
+  },
+  {
+    "id": 50,
+    "grupo": "Grupo I",
+    "rodada": 1,
+    "time_casa_nome": "Iraque",
+    "time_fora_nome": "Noruega",
+    "data_jogo": "2026-06-16 19:00"
+  },
+  {
+    "id": 51,
+    "grupo": "Grupo I",
+    "rodada": 2,
+    "time_casa_nome": "França",
+    "time_fora_nome": "Iraque",
+    "data_jogo": "2026-06-22 18:00"
+  },
+  {
+    "id": 52,
+    "grupo": "Grupo I",
+    "rodada": 2,
+    "time_casa_nome": "Noruega",
+    "time_fora_nome": "Senegal",
+    "data_jogo": "2026-06-22 21:00"
+  },
+  {
+    "id": 53,
+    "grupo": "Grupo I",
+    "rodada": 3,
+    "time_casa_nome": "Noruega",
+    "time_fora_nome": "França",
+    "data_jogo": "2026-06-26 16:00"
+  },
+  {
+    "id": 54,
+    "grupo": "Grupo I",
+    "rodada": 3,
+    "time_casa_nome": "Senegal",
+    "time_fora_nome": "Iraque",
+    "data_jogo": "2026-06-26 16:00"
+  },
+  {
+    "id": 55,
+    "grupo": "Grupo J",
+    "rodada": 1,
+    "time_casa_nome": "Argentina",
+    "time_fora_nome": "Argélia",
+    "data_jogo": "2026-06-16 22:00"
+  },
+  {
+    "id": 56,
+    "grupo": "Grupo J",
+    "rodada": 1,
+    "time_casa_nome": "Áustria",
+    "time_fora_nome": "Jordânia",
+    "data_jogo": "2026-06-17 01:00"
+  },
+  {
+    "id": 57,
+    "grupo": "Grupo J",
+    "rodada": 2,
+    "time_casa_nome": "Argentina",
+    "time_fora_nome": "Áustria",
+    "data_jogo": "2026-06-22 14:00"
+  },
+  {
+    "id": 58,
+    "grupo": "Grupo J",
+    "rodada": 2,
+    "time_casa_nome": "Jordânia",
+    "time_fora_nome": "Argélia",
+    "data_jogo": "2026-06-23 00:00"
+  },
+  {
+    "id": 59,
+    "grupo": "Grupo J",
+    "rodada": 3,
+    "time_casa_nome": "Argélia",
+    "time_fora_nome": "Áustria",
+    "data_jogo": "2026-06-27 23:00"
+  },
+  {
+    "id": 60,
+    "grupo": "Grupo J",
+    "rodada": 3,
+    "time_casa_nome": "Jordânia",
+    "time_fora_nome": "Argentina",
+    "data_jogo": "2026-06-27 23:00"
+  },
+  {
+    "id": 61,
+    "grupo": "Grupo K",
+    "rodada": 1,
+    "time_casa_nome": "Portugal",
+    "time_fora_nome": "RD Congo",
+    "data_jogo": "2026-06-17 14:00"
+  },
+  {
+    "id": 62,
+    "grupo": "Grupo K",
+    "rodada": 1,
+    "time_casa_nome": "Uzbequistão",
+    "time_fora_nome": "Colômbia",
+    "data_jogo": "2026-06-17 23:00"
+  },
+  {
+    "id": 63,
+    "grupo": "Grupo K",
+    "rodada": 2,
+    "time_casa_nome": "Portugal",
+    "time_fora_nome": "Uzbequistão",
+    "data_jogo": "2026-06-23 14:00"
+  },
+  {
+    "id": 64,
+    "grupo": "Grupo K",
+    "rodada": 2,
+    "time_casa_nome": "Colômbia",
+    "time_fora_nome": "RD Congo",
+    "data_jogo": "2026-06-23 23:00"
+  },
+  {
+    "id": 65,
+    "grupo": "Grupo K",
+    "rodada": 3,
+    "time_casa_nome": "Colômbia",
+    "time_fora_nome": "Portugal",
+    "data_jogo": "2026-06-27 20:30"
+  },
+  {
+    "id": 66,
+    "grupo": "Grupo K",
+    "rodada": 3,
+    "time_casa_nome": "RD Congo",
+    "time_fora_nome": "Uzbequistão",
+    "data_jogo": "2026-06-27 20:30"
+  },
+  {
+    "id": 67,
+    "grupo": "Grupo L",
+    "rodada": 1,
+    "time_casa_nome": "Inglaterra",
+    "time_fora_nome": "Croácia",
+    "data_jogo": "2026-06-17 17:00"
+  },
+  {
+    "id": 68,
+    "grupo": "Grupo L",
+    "rodada": 1,
+    "time_casa_nome": "Gana",
+    "time_fora_nome": "Panamá",
+    "data_jogo": "2026-06-17 20:00"
+  },
+  {
+    "id": 69,
+    "grupo": "Grupo L",
+    "rodada": 2,
+    "time_casa_nome": "Inglaterra",
+    "time_fora_nome": "Gana",
+    "data_jogo": "2026-06-23 17:00"
+  },
+  {
+    "id": 70,
+    "grupo": "Grupo L",
+    "rodada": 2,
+    "time_casa_nome": "Panamá",
+    "time_fora_nome": "Croácia",
+    "data_jogo": "2026-06-23 20:00"
+  },
+  {
+    "id": 71,
+    "grupo": "Grupo L",
+    "rodada": 3,
+    "time_casa_nome": "Panamá",
+    "time_fora_nome": "Inglaterra",
+    "data_jogo": "2026-06-27 18:00"
+  },
+  {
+    "id": 72,
+    "grupo": "Grupo L",
+    "rodada": 3,
+    "time_casa_nome": "Croácia",
+    "time_fora_nome": "Gana",
+    "data_jogo": "2026-06-27 18:00"
+  }
+]

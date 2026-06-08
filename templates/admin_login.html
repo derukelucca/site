@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Admin</title>
+</head>
+<body>
+  <h1>Área Administrativa</h1>
+  <form method="post">
+    <label>Digite a senha:</label><br>
+    <input type="password" name="senha" required>
+    <button type="submit">Entrar</button>
+  </form>
+  {% if erro %}
+    <p style="color:red;">{{ erro }}</p>
+  {% endif %}
+</body>
+</html>
+
