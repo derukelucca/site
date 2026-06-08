@@ -62,10 +62,10 @@
 
     async function carregarDadosIniciais() {
       [usuarios, jogos, rodadaData, resultadosData] = await Promise.all([
-        fetch('/static/usuarios.json').then(r => r.json()),
-        fetch('/static/jogos.json').then(r => r.json()),
-        fetch('/static/rodada_atual.json').then(r => r.json()).catch(() => ({ rodada: 1 })),
-        fetch('/static/resultados.json').then(r => r.json()).catch(() => [])
+        fetch('/data/usuarios').then(r => r.json()),
+        fetch('/data/jogos').then(r => r.json()),
+        fetch('/data/rodada_atual').then(r => r.json()).catch(() => ({ rodada: 1 })),
+        fetch('/data/resultados').then(r => r.json()).catch(() => [])
       ]);
 
       rodadaAtual = rodadaData.rodada || 1;
@@ -133,7 +133,7 @@
     }
 
     async function carregarApostas() {
-      apostas = await fetch('/static/apostas.json').then(r => r.json());
+      apostas = await fetch('/data/apostas').then(r => r.json());
     }
 
     function compararResultado(aposta, resultado) {
