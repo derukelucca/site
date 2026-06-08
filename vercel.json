@@ -1,0 +1,12 @@
+{
+    "builds": [
+        {
+            "src": "app.py",
+            "use": "@vercel/python"
+        },
+        {
+            "src": "/(.*)",
+            "use": "/app.py"
+        }
+    ]
+}
